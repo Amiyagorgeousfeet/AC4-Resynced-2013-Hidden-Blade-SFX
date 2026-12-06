@@ -1,5 +1,7 @@
 # AC4-Resynced-2013-Hidden-Blade-SFX
 Classic 2013 Hidden Blade &amp; Assassination SFX mod for Assassin's Creed: Black Flag Resynced (PC).
+## Nexus Mods
+A script-free manual installation package is also hosted on **[Nexus Mods — 2013 Black Flag Hidden Blade Sound Overhaul](https://www.nexusmods.com/assassinscreedblackflagresynced/mods/684)** — if you enjoy the mod, feel free to leave an Endorsement or feedback there!
 # Classic 2013 Hidden Blade & Assassination SFX
 **for *Assassin's Creed: Black Flag Resynced* (PC)**
 
